@@ -1,0 +1,12 @@
+# Build files
+*.o
+*.out
+*.exe
+*.obj
+
+# macOS
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
